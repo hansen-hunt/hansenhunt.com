@@ -38,7 +38,8 @@ embeds this form (a Connection Crew page, for instance) needs adding there too.
 ## Page structure (top to bottom)
 
 1. Sticky nav: H mark + two-line serif wordmark ("Connection / by Hansen Hunt"), links
-   Work with me, About, What I do, Let's Connect. Logo starts 56px and shrinks to 34px
+   Work with me, About, What I do, Prompt Library (out to `prompts.hansenhunt.com`),
+   Let's Connect. Logo starts 56px and shrinks to 34px
    on scroll. Hamburger menu under 40rem.
 2. Hero on the Dawn gradient: big H mark (desktop only), H1 "Hansen Hunt", lede, Let's
    Connect button, and an arch-shaped photo (Balboa Park arches, Hansen speaking).
@@ -46,6 +47,9 @@ embeds this form (a Connection Crew page, for instance) needs adding there too.
    Event activations, Connection Crew (double-width, with a People / Technology strip
    for the Covve badge technology), Circles, Connection Buddy, Speaking (last, on
    purpose; Hansen does not want to be positioned as a keynote speaker).
+   Under the five cards, one white strip (`.library`) links to The Connection Prompt
+   Library. It is a free resource, so it is a strip and never a sixth card. The library
+   is also linked from the third pillar and the footer.
 4. "The idea behind the work": thesis "Resilience is relational.", two paragraphs, the
    Care Pathway pill strip, closing line "Low-stakes connection creates high-stakes
    capacity.", and a time-boxed Upcoming note between `<!-- upcoming:start -->` and
