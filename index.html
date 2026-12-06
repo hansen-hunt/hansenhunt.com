@@ -107,6 +107,11 @@
   .card .ask:hover{color:var(--coral)}
   .c-yellow{background:var(--yellow);--tint:var(--yellow)} .c-mint{background:var(--mint);--tint:var(--mint)} .c-lavender{background:var(--lavender);--tint:var(--lavender)} .c-pink{background:var(--pink);--tint:var(--pink)}
   .c-navy{background:var(--navy);color:#fff;--tint:var(--yellow)} .c-navy .label{color:rgba(255,255,255,.7)} .c-navy .ask:hover{color:var(--yellow)}
+  .library{margin-top:1rem;border:1px solid var(--rule);border-radius:20px;padding:1.75rem;display:flex;flex-direction:column;align-items:flex-start;gap:1.25rem;background:#fff}
+  .library h3{margin:.4rem 0 .35em}
+  .library p{margin:0;color:var(--soft);max-width:44ch}
+  .library .btn{flex:none}
+  @media (min-width:44rem){.library{flex-direction:row;align-items:center;justify-content:space-between;gap:2rem}}
   .crew-layers{display:grid;gap:.9rem;margin:0 0 1.5rem}
   .crew-layers > div{border-top:1px solid rgba(3,41,107,.18);padding-top:.75rem}
   .crew-layers .label{font-size:.7rem}
@@ -208,6 +213,8 @@
   .foot-brand{flex-basis:100%;margin:0;font-family:var(--font-serif);font-size:1.1rem;color:#fff}
   .foot-tagline{flex:0 0 100%;margin:0 0 1rem}
   .foot-tagline span{display:block;max-width:52ch}
+  footer a{text-decoration-color:rgba(255,255,255,.4);text-decoration-thickness:1px}
+  footer a:hover{color:#fff}
 </style>
 </head>
 <body>
@@ -220,6 +227,7 @@
       <li><a href="#services">Work with me</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#expertise">What I do</a></li>
+      <li><a href="https://prompts.hansenhunt.com/">Prompt Library</a></li>
       <li><a href="mailto:connect@hansenhunt.com?subject=Let%27s%20connect">Let's Connect</a></li>
     </ul>
   </div>
@@ -318,6 +326,14 @@
           <a class="ask" href="mailto:connect@hansenhunt.com?subject=Speaking%20inquiry">Ask about a talk</a>
         </article>
       </div>
+      <aside class="library" aria-labelledby="library-title">
+        <div>
+          <span class="label">Free to use and share</span>
+          <h3 id="library-title">The Connection Prompt Library</h3>
+          <p>Connection prompts and activities for your next gathering. Each one says why it works and how to host it well.</p>
+        </div>
+        <a class="btn" href="https://prompts.hansenhunt.com/">Browse the library</a>
+      </aside>
     </div>
   </section>
 
@@ -418,6 +434,7 @@
           <p>Designing experiences and tools so connection happens on purpose.</p>
           <ul>
             <li><strong><a href="https://covve.com/connectioncrew/">Connection Crew by Covve</a></strong><span>Lead; one million people more connected by 2030</span></li>
+            <li><strong><a href="https://prompts.hansenhunt.com/">The Connection Prompt Library</a></strong><span>Free prompts and activities, with why they work and how to host them</span></li>
             <li><strong>Connection Buddy</strong><span>Helping San Diego club and community leaders find a place to meet, with a warm intro instead of a cold inquiry. Coming soon.</span></li>
             <li><strong>Relational resilience</strong><span>With Sara Schairer, exploring how connection and compassion become a community's capacity to handle hard things</span></li>
           </ul>
@@ -450,6 +467,7 @@
     <p class="foot-brand">Connection by Hansen</p>
     <p class="foot-tagline"><span>Designing experiences and communities where people feel seen, make real friends, and build their support systems.</span></p>
     <span>hansenhunt.com</span>
+    <span><a href="https://prompts.hansenhunt.com/">The Connection Prompt Library</a></span>
     <span>San Diego, California</span>
   </div>
 </footer>
