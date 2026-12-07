@@ -103,11 +103,9 @@ No photo is used twice on the page.
 
 ## Open items (Oct 2026)
 
-- The four links to The Connection Prompt Library point at
-  `https://connection-prompt-library.netlify.app/` because `prompts.hansenhunt.com` has
-  no DNS record yet (DNS is at GoDaddy). Once that address opens, change all four in
-  `index.html` to `https://prompts.hansenhunt.com/`.
-
+- The Connection Prompt Library is live at `https://prompts.hansenhunt.com/` (a Netlify
+  site on its own repository; the DNS record is at GoDaddy). All four links in
+  `index.html` point there since 7 Dec 2026. The old netlify.app address still opens.
 
 - LinkedIn Company Page URL for the footer links (placeholder comment in place).
 - A dedicated page for the Covve badge technology / Connection Crew, built from
