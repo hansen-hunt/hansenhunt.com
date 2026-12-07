@@ -38,7 +38,7 @@ embeds this form (a Connection Crew page, for instance) needs adding there too.
 ## Page structure (top to bottom)
 
 1. Sticky nav: H mark + two-line serif wordmark ("Connection / by Hansen Hunt"), links
-   Work with me, About, What I do, Prompt Library (out to `prompts.hansenhunt.com`),
+   Work with me, About, What I do, Prompt Library (out to the library, see the note below),
    Let's Connect. Logo starts 56px and shrinks to 34px
    on scroll. Hamburger menu under 40rem.
 2. Hero on the Dawn gradient: big H mark (desktop only), H1 "Hansen Hunt", lede, Let's
@@ -102,6 +102,11 @@ band 900x1200 and 1350x1800 (3:4, shown whole); portrait 600x750 and 900x1125.
 No photo is used twice on the page.
 
 ## Open items (Oct 2026)
+
+- The four links to The Connection Prompt Library point at
+  `https://connection-prompt-library.netlify.app/` because `prompts.hansenhunt.com` has
+  no DNS record yet (DNS is at GoDaddy). Once that address opens, change all four in
+  `index.html` to `https://prompts.hansenhunt.com/`.
 
 
 - LinkedIn Company Page URL for the footer links (placeholder comment in place).
